@@ -31,4 +31,5 @@
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/karemelghaley27-del/InstaShield-ASPNET-Core.git](https://github.com/karemelghaley27-del/InstaShield-ASPNET-Core.git)
+  git clone [https://github.com/karemelghaley27-del/InstaShield-ASPNET-Core.git](https://github.com/karemelghaley27-del/InstaShield-ASPNET-Core.git)
+}
